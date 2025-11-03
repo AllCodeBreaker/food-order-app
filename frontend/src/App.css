@@ -1,0 +1,15 @@
+:root{
+  --white: #ffffff;
+  --dusty-white: #f3f3f3;
+
+}
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: var(--dusty-white);
+}
